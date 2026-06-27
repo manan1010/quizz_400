@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>GPSSB AAE Electrical 2026 — Prediction Test Series</title>
+<meta name="description" content="400 premium prediction questions for GPSSB AAE Electrical 2026 exam preparation.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+<!-- ============ APP ROOT ============ -->
+<div id="app">
+
+  <!-- ============ TOP PROGRESS BAR (shown only during quiz) ============ -->
+  <div id="circuit-progress" class="circuit-progress" hidden>
+    <div class="circuit-progress-fill" id="circuit-progress-fill"></div>
+  </div>
+
+  <!-- ============ HOME SCREEN ============ -->
+  <section id="screen-home" class="screen screen-home">
+    <header class="home-topbar">
+      <div class="brand">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <path d="M15 2 L6 16 H12.5 L11 26 L22 11 H15.5 L17 2 Z" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">VoltPrep</span>
+      </div>
+      <div class="home-topbar-actions">
+        <button class="icon-btn" id="btn-settings" aria-label="Settings" title="Settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06A1.65 1.65 0 005 15.92 1.65 1.65 0 003.51 15H3.4a2 2 0 110-4h.09A1.65 1.65 0 005 9.6a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 5.6c.6-.18 1-.74 1-1.51V4a2 2 0 114 0v.09c0 .77.4 1.33 1 1.51.6.18 1.27.05 1.74-.33l.06-.06a2 2 0 112.83 2.83l-.06.06c-.38.47-.51 1.14-.33 1.74.18.6.74 1 1.51 1H21a2 2 0 110 4h-.09c-.77 0-1.33.4-1.51 1z"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle dark/light mode">
+          <svg id="theme-icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="icon-btn" id="sound-toggle" aria-label="Toggle sound" title="Toggle sound effects">
+          <svg id="sound-icon-on" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M19.07 4.93a10 10 0 010 14.14M15.54 8.46a5 5 0 010 7.07"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="pulse-dot"></span> GPSSB Recruitment 2026 · Electrical Branch
+        </div>
+        <h1 class="hero-title">GPSSB AAE<br><span class="hero-title-accent">Electrical</span></h1>
+        <p class="hero-subtitle">400 premium prediction questions, engineered from the official syllabus — circuits to policy, fully simulated exam conditions.</p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-lg" id="btn-start-quiz">
+            <span>Start Full Test</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <button class="btn btn-ghost btn-lg" id="btn-customize">
+            Customize Test
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-value" data-count="400">0</span>
+            <span class="stat-label">Questions</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" data-count="18">0</span>
+            <span class="stat-label">Subjects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" data-count="200">0</span>
+            <span class="stat-label">Technical</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" data-count="200">0</span>
+            <span class="stat-label">Non-Technical</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 360 360" class="circuit-art">
+          <g stroke="currentColor" stroke-width="1.5" fill="none" opacity="0.5">
+            <path d="M40 80 H140 V40 H260" />
+            <path d="M40 180 H100 V220 H220 V140 H320" />
+            <path d="M60 300 H160 V260 H300" />
+            <path d="M180 40 V120" />
+            <path d="M260 220 V300" />
+          </g>
+          <g fill="currentColor">
+            <circle cx="40" cy="80" r="4"/>
+            <circle cx="260" cy="40" r="4"/>
+            <circle cx="40" cy="180" r="4"/>
+            <circle cx="320" cy="140" r="4"/>
+            <circle cx="60" cy="300" r="4"/>
+            <circle cx="300" cy="260" r="4"/>
+            <circle cx="180" cy="120" r="5" class="node-pulse"/>
+            <circle cx="220" cy="220" r="5" class="node-pulse" style="animation-delay:.6s"/>
+            <circle cx="160" cy="260" r="5" class="node-pulse" style="animation-delay:1.2s"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- ============ STREAK / XP STRIP ============ -->
+    <div class="profile-strip" id="profile-strip">
+      <div class="profile-stat">
+        <span class="profile-icon">🔥</span>
+        <div><strong id="ps-streak">0</strong><small>Day streak</small></div>
+      </div>
+      <div class="profile-stat">
+        <span class="profile-icon">⚡</span>
+        <div><strong id="ps-xp">0</strong><small>XP earned</small></div>
+      </div>
+      <div class="profile-stat">
+        <span class="profile-icon">🏆</span>
+        <div><strong id="ps-level">1</strong><small>Level</small></div>
+      </div>
+      <div class="profile-stat">
+        <span class="profile-icon">🔖</span>
+        <div><strong id="ps-bookmarks">0</strong><small>Bookmarked</small></div>
+      </div>
+      <button class="link-btn" id="btn-resume" hidden>Resume last test →</button>
+    </div>
+
+    <!-- ============ FILTERS / MODES SECTION ============ -->
+    <section class="section">
+      <h2 class="section-title">Build your test</h2>
+      <p class="section-sub">Pick a mode, an order, and the topics you want to drill.</p>
+
+      <div class="config-grid">
+        <div class="config-card">
+          <h3>Quiz Mode</h3>
+          <div class="pill-group" id="mode-group" data-group="mode">
+            <button class="pill active" data-value="practice">Practice<small>Instant feedback</small></button>
+            <button class="pill" data-value="exam">Exam<small>Reveal at end</small></button>
+          </div>
+        </div>
+        <div class="config-card">
+          <h3>Question Order</h3>
+          <div class="pill-group" id="order-group" data-group="order">
+            <button class="pill active" data-value="sequential">Sequential</button>
+            <button class="pill" data-value="random">Random</button>
+          </div>
+        </div>
+        <div class="config-card">
+          <h3>Question Set</h3>
+          <div class="pill-group" id="set-group" data-group="set">
+            <button class="pill active" data-value="all">All 400</button>
+            <button class="pill" data-value="random50">Random 50</button>
+            <button class="pill" data-value="random100">Random 100</button>
+            <button class="pill" data-value="random20">Random 20</button>
+            <button class="pill" data-value="bookmarked">Bookmarked</button>
+            <button class="pill" data-value="wrong">Wrong only</button>
+            <button class="pill" data-value="unattempted">Unattempted</button>
+          </div>
+        </div>
+        <div class="config-card">
+          <h3>Timer</h3>
+          <div class="pill-group" id="timer-group" data-group="timer">
+            <button class="pill active" data-value="on">On · 1 min/Q</button>
+            <button class="pill" data-value="off">Off</button>
+          </div>
+        </div>
+        <div class="config-card">
+          <h3>Negative Marking</h3>
+          <div class="pill-group" id="neg-group" data-group="negative">
+            <button class="pill active" data-value="off">Off</button>
+            <button class="pill" data-value="on">On · −0.25</button>
+          </div>
+        </div>
+        <div class="config-card config-card-wide">
+          <h3>Topics <span class="muted" id="topic-count-label"></span></h3>
+          <div class="topic-chip-grid" id="topic-chip-grid"></div>
+        </div>
+      </div>
+
+      <div class="config-footer">
+        <div class="config-footer-info" id="config-summary">400 questions selected</div>
+        <button class="btn btn-primary btn-lg" id="btn-launch">
+          Launch Test
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ============ QUICK ACCESS CARDS ============ -->
+    <section class="section">
+      <h2 class="section-title">Quick access</h2>
+      <div class="quick-grid">
+        <button class="quick-card" id="qc-bookmarks">
+          <span class="quick-icon">🔖</span>
+          <span class="quick-title">Bookmarks</span>
+          <span class="quick-sub" id="qc-bookmarks-count">0 saved</span>
+        </button>
+        <button class="quick-card" id="qc-wrong">
+          <span class="quick-icon">❌</span>
+          <span class="quick-title">Wrong Answers</span>
+          <span class="quick-sub" id="qc-wrong-count">0 to review</span>
+        </button>
+        <button class="quick-card" id="qc-history">
+          <span class="quick-icon">📊</span>
+          <span class="quick-title">Score History</span>
+          <span class="quick-sub" id="qc-history-count">0 attempts</span>
+        </button>
+        <button class="quick-card" id="qc-daily">
+          <span class="quick-icon">🎯</span>
+          <span class="quick-title">Daily Challenge</span>
+          <span class="quick-sub">10 fresh questions</span>
+        </button>
+      </div>
+    </section>
+
+    <footer class="home-footer">
+      <p>Built for serious GPSSB AAE Electrical aspirants. Good luck on exam day.</p>
+    </footer>
+  </section>
+
+  <!-- ============ QUIZ SCREEN ============ -->
+  <section id="screen-quiz" class="screen screen-quiz" hidden>
+    <header class="quiz-topbar">
+      <button class="icon-btn" id="btn-quiz-exit" aria-label="Exit test" title="Exit test">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </button>
+
+      <div class="quiz-topbar-mid">
+        <div class="timer-pill" id="timer-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <span id="timer-display">00:00</span>
+          <button class="timer-pause-btn" id="btn-timer-pause" title="Pause timer">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+        </div>
+        <div class="quiz-progress-text"><span id="qp-current">1</span> / <span id="qp-total">400</span></div>
+      </div>
+
+      <div class="quiz-topbar-end">
+        <div class="score-pill" id="score-pill" hidden>Score: <strong id="score-display">0</strong></div>
+        <button class="icon-btn" id="btn-palette-toggle" aria-label="Question palette" title="Question palette">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="quiz-progress-bar"><div class="quiz-progress-fill" id="quiz-progress-fill"></div></div>
+
+    <div class="quiz-body">
+      <main class="quiz-main">
+        <div class="question-card" id="question-card">
+          <div class="question-card-head">
+            <span class="qnum-badge" id="qnum-badge">Q1</span>
+            <span class="topic-badge" id="topic-badge">Topic</span>
+            <span class="difficulty-badge" id="difficulty-badge">Medium</span>
+            <button class="bookmark-btn" id="btn-bookmark" aria-label="Bookmark this question" title="Bookmark">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 012-2h10a2 2 0 012 2z"/></svg>
+            </button>
+          </div>
+
+          <p class="question-text" id="question-text">Loading question…</p>
+
+          <div class="options-grid" id="options-grid"></div>
+
+          <div class="feedback-panel" id="feedback-panel" hidden>
+            <div class="feedback-head" id="feedback-head"></div>
+            <p class="feedback-explanation" id="feedback-explanation"></p>
+          </div>
+
+          <div class="question-actions">
+            <button class="btn btn-subtle" id="btn-mark-review">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              Mark for Review
+            </button>
+            <button class="btn btn-subtle" id="btn-clear-response">Clear Response</button>
+          </div>
+        </div>
+
+        <nav class="quiz-nav-bar">
+          <button class="btn btn-ghost" id="btn-prev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            Previous
+          </button>
+          <button class="btn btn-ghost" id="btn-skip">Skip</button>
+          <button class="btn btn-primary" id="btn-next">
+            Next
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+          <button class="btn btn-success" id="btn-finish" hidden>
+            Finish Test
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
+          </button>
+        </nav>
+      </main>
+
+      <aside class="quiz-sidebar" id="quiz-sidebar">
+        <div class="sidebar-section">
+          <h4>Legend</h4>
+          <div class="legend-grid">
+            <div class="legend-item"><span class="legend-dot legend-answered"></span>Answered</div>
+            <div class="legend-item"><span class="legend-dot legend-skipped"></span>Skipped</div>
+            <div class="legend-item"><span class="legend-dot legend-review"></span>For Review</div>
+            <div class="legend-item"><span class="legend-dot legend-current"></span>Current</div>
+            <div class="legend-item"><span class="legend-dot legend-notvisited"></span>Not Visited</div>
+          </div>
+          <p class="kbd-hint">⌨ A–D select · ←/→ navigate · M review · K bookmark</p>
+        </div>
+        <div class="sidebar-section sidebar-search">
+          <input type="search" id="palette-search" placeholder="Jump to question #, topic…" autocomplete="off">
+        </div>
+        <div class="sidebar-section palette-scroll">
+          <div class="question-palette" id="question-palette"></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ RESULT SCREEN ============ -->
+  <section id="screen-result" class="screen screen-result" hidden>
+    <div class="result-container">
+      <div class="result-hero">
+        <div class="result-ring-wrap">
+          <svg class="result-ring" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="88" class="ring-track"/>
+            <circle cx="100" cy="100" r="88" class="ring-fill" id="result-ring-fill"/>
+          </svg>
+          <div class="result-ring-center">
+            <span class="result-percent" id="result-percent">0%</span>
+            <span class="result-percent-label">Accuracy</span>
+          </div>
+        </div>
+        <h1 class="result-verdict" id="result-verdict">Great effort!</h1>
+        <p class="result-sub" id="result-sub">Here's how you did.</p>
+        <div class="result-passfail" id="result-passfail"></div>
+      </div>
+
+      <div class="result-stats-grid">
+        <div class="result-stat-card"><span id="rs-total">0</span><label>Total</label></div>
+        <div class="result-stat-card rs-correct"><span id="rs-correct">0</span><label>Correct</label></div>
+        <div class="result-stat-card rs-wrong"><span id="rs-wrong">0</span><label>Wrong</label></div>
+        <div class="result-stat-card rs-skipped"><span id="rs-skipped">0</span><label>Skipped</label></div>
+        <div class="result-stat-card"><span id="rs-score">0</span><label>Score</label></div>
+        <div class="result-stat-card"><span id="rs-time">0:00</span><label>Time Taken</label></div>
+        <div class="result-stat-card"><span id="rs-avgtime">0s</span><label>Avg Time/Q</label></div>
+        <div class="result-stat-card"><span id="rs-xp">+0</span><label>XP Earned</label></div>
+      </div>
+
+      <div class="result-charts">
+        <div class="chart-card">
+          <h3>Performance Breakdown</h3>
+          <canvas id="chart-pie" width="280" height="280"></canvas>
+        </div>
+        <div class="chart-card chart-card-wide">
+          <h3>Topic-wise Accuracy</h3>
+          <div id="chart-bar" class="bar-chart"></div>
+        </div>
+      </div>
+
+      <div class="insights-card">
+        <h3>📈 Performance Insights</h3>
+        <ul id="insights-list" class="insights-list"></ul>
+      </div>
+
+      <div class="result-section">
+        <div class="result-section-head">
+          <h3>Question Review</h3>
+          <div class="review-filter-pills" id="review-filter-pills">
+            <button class="pill active" data-filter="all">All</button>
+            <button class="pill" data-filter="wrong">Wrong</button>
+            <button class="pill" data-filter="correct">Correct</button>
+            <button class="pill" data-filter="skipped">Skipped</button>
+            <button class="pill" data-filter="bookmarked">Bookmarked</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn btn-subtle" id="btn-export-pdf">Export Result (PDF)</button>
+        <button class="btn btn-subtle" id="btn-export-wrong">Export Wrong Qs</button>
+        <button class="btn btn-ghost" id="btn-retake-wrong">Retake Wrong</button>
+        <button class="btn btn-ghost" id="btn-retake-bookmarked">Retake Bookmarked</button>
+        <button class="btn btn-ghost" id="btn-retake-full">Retake Full Test</button>
+        <button class="btn btn-primary" id="btn-back-home">Back to Home</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ TOAST / OVERLAYS ============ -->
+<div class="toast-stack" id="toast-stack"></div>
+
+<div class="modal-overlay" id="modal-overlay" hidden>
+  <div class="modal-box" id="modal-box"></div>
+</div>
+
+<div class="confetti-canvas-wrap" id="confetti-wrap" hidden>
+  <canvas id="confetti-canvas"></canvas>
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
